@@ -1,0 +1,11 @@
+[Default Applications]
+image/jpeg=com.nexonix.Photos.desktop
+image/png=com.nexonix.Photos.desktop
+image/gif=com.nexonix.Photos.desktop
+image/webp=com.nexonix.Photos.desktop
+image/bmp=com.nexonix.Photos.desktop
+image/tiff=com.nexonix.Photos.desktop
+image/avif=com.nexonix.Photos.desktop
+image/heic=com.nexonix.Photos.desktop
+image/heif=com.nexonix.Photos.desktop
+image/svg+xml=com.nexonix.Photos.desktop
