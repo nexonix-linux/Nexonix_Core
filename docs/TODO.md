@@ -19,7 +19,7 @@
 
 ## feat: Nexonix Photos in the system
 
-- [ ] feat: depend on `nexonix-photos` and make it the default image app
+- [x] feat: depend on `nexonix-photos` and make it the default image app
   - Do: add `nexonix-photos` to the `Depends` of `nexonix-desktop`; in `nexonix-desktop-settings` ship `/etc/xdg/gnome-mimeapps.list` mapping `image/jpeg`, `image/png`, `image/gif`, `image/webp`, `image/bmp`, `image/tiff`, `image/avif`, `image/heic`, `image/heif` and `image/svg+xml` to `com.nexonix.Photos.desktop` (verify in the VM that it wins over Loupe; if not, try `/usr/share/applications/gnome-mimeapps.list`). Check that the `MimeType` of the Photos desktop entry lists these types. Raise the versions. Loupe stays.
-  - Result: written and built (`nexonix-desktop` and `nexonix-desktop-settings` 0.1.1, the list is `/etc/xdg/gnome-mimeapps.list`; `/usr/share/applications/gnome-mimeapps.list` belongs to `gnome-session-common`, so 0.1.1 did not install and 0.1.2 replaced it); the VM check is left (that `/etc/xdg` wins over the GNOME list for `image/*`).
+  - Result: written and built (`nexonix-desktop` and `nexonix-desktop-settings` 0.1.1, the list is `/etc/xdg/gnome-mimeapps.list`; `/usr/share/applications/gnome-mimeapps.list` belongs to `gnome-session-common`, so 0.1.1 did not install and 0.1.2 replaced it); checked in a live VM on 20 Dec 2026: a double click opens Photos.
   - Done when: in the VM `xdg-mime query default image/jpeg` prints `com.nexonix.Photos.desktop` and a double click in Files opens Photos.
