@@ -1,3 +1,6 @@
+[org.gnome.desktop.interface]
+icon-theme='Nexonix'
+
 [org.gnome.shell]
 favorite-apps=['firefox-esr.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.Terminal.desktop', 'org.gnome.Software.desktop', 'org.gnome.Settings.desktop']
 
