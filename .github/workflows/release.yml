@@ -1,0 +1,76 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CHECK_COMMAND: shellcheck scripts/*.sh
+  BUILD_COMMAND: docker run --rm -v "$PWD:/src" -w /src debian:13 sh scripts/ci.sh
+
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.read.outputs.version }}
+      release: ${{ steps.read.outputs.release }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: read
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          echo "version=$(date +%Y.%m.%d).${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+          sh scripts/plan.sh >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: steps.read.outputs.release == 'true'
+        with:
+          name: versions
+          path: versions.txt
+
+  check:
+    needs: version
+    if: needs.version.outputs.release == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ${{ env.CHECK_COMMAND }}
+
+  build:
+    needs: [version, check]
+    if: needs.version.outputs.release == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ${{ env.BUILD_COMMAND }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: debs
+          path: out/*.deb
+          if-no-files-found: error
+
+  release:
+    needs: [version, build]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v${{ needs.version.outputs.version }}" dist/* \
+            --repo "${{ github.repository }}" \
+            --target "${{ github.sha }}" \
+            --title "v${{ needs.version.outputs.version }}" \
+            --notes-file dist/versions.txt
