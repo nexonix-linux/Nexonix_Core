@@ -1,3 +1,10 @@
+nexonix-desktop (0.1.2) trixie; urgency=medium
+
+  * Install the default application list into /etc/xdg: 0.1.1 put it into
+    /usr/share/applications, which gnome-session-common owns, and did not unpack.
+
+ -- Nexonix Linux <packages@nexonix.invalid>  Sun, 20 Dec 2026 20:00:00 +0000
+
 nexonix-desktop (0.1.1) trixie; urgency=medium
 
   * Depend on nexonix-photos and make it the default application for images.
