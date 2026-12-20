@@ -7,4 +7,4 @@ ID=nexonix
 ID_LIKE=debian
 DEBIAN_CODENAME=trixie
 LOGO=nexonix-logo
-ANSI_COLOR="38;2;61;242;122"
+ANSI_COLOR="38;2;94;217;158"

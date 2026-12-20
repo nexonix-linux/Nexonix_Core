@@ -1,3 +1,9 @@
+nexonix-branding (0.1.2) trixie; urgency=medium
+
+  * Redraw the logo, the boot, login and wallpaper art in the Nexonix icon style: mint and light gradients, one accent green (#5ED99E) instead of #3DF27A, graphite #0E0F10 instead of #111513.
+
+ -- Nexonix Linux <packages@nexonix.invalid>  Sun, 20 Dec 2026 22:00:00 +0000
+
 nexonix-branding (0.1.1) trixie; urgency=medium
 
   * Make the login logo 280 px wide and centre its content.

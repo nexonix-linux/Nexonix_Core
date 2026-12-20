@@ -4,10 +4,10 @@
     "type": "file",
     "source": "/usr/share/nexonix/logo.txt",
     "padding": { "top": 1, "left": 3, "right": 4 },
-    "color": { "1": "38;2;61;242;122", "2": "38;2;230;234;231" }
+    "color": { "1": "38;2;94;217;158", "2": "38;2;235;237;238" }
   },
   "display": {
-    "color": { "keys": "38;2;61;242;122", "title": "38;2;230;234;231" }
+    "color": { "keys": "38;2;94;217;158", "title": "38;2;235;237;238" }
   },
   "modules": [
     "title", "separator", "os", "host", "kernel", "uptime", "packages", "shell",

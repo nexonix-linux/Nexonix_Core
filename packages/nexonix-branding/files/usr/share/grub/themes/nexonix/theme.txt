@@ -1,5 +1,5 @@
 desktop-image: "background.png"
-desktop-color: "#111513"
+desktop-color: "#0E0F10"
 title-text: ""
 terminal-font: "Unifont Regular 16"
 
@@ -9,9 +9,9 @@ terminal-font: "Unifont Regular 16"
 	top = 56%
 	height = 36%
 	item_font = "Unifont Regular 16"
-	item_color = "#8a918d"
+	item_color = "#8E9397"
 	selected_item_font = "Unifont Regular 16"
-	selected_item_color = "#3df27a"
+	selected_item_color = "#5ED99E"
 	item_height = 28
 	item_padding = 6
 	item_spacing = 6

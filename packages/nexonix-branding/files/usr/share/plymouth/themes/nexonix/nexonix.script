@@ -1,5 +1,5 @@
-Window.SetBackgroundTopColor(0.067, 0.082, 0.075);
-Window.SetBackgroundBottomColor(0.067, 0.082, 0.075);
+Window.SetBackgroundTopColor(0.055, 0.059, 0.063);
+Window.SetBackgroundBottomColor(0.055, 0.059, 0.063);
 
 bar_width = 240;
 bar_height = 4;
