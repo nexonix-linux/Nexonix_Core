@@ -1,11 +1,11 @@
-# Contributing to Nexonix Linux
+# Contributing to Nexonix Core
 
-Thank you for your interest in contributing to **Nexonix Linux**!  
+Thank you for your interest in contributing to **Nexonix Core**!  
 We appreciate every contribution, big or small, and your efforts help improve the project for everyone.
 
 ## How to Contribute
 
-There are several ways you can contribute to **Nexonix Linux**:
+There are several ways you can contribute to **Nexonix Core**:
 
 ### 1. Reporting Issues
 
@@ -14,7 +14,7 @@ There are several ways you can contribute to **Nexonix Linux**:
 
 ### 2. Suggesting Enhancements
 
-- If you have ideas for improving **Nexonix Linux**, please describe them in a new issue.
+- If you have ideas for improving **Nexonix Core**, please describe them in a new issue.
 - Include examples or use cases whenever possible.
 
 ### 3. Submitting Pull Requests
@@ -23,12 +23,12 @@ There are several ways you can contribute to **Nexonix Linux**:
 - Keep your changes focused on a single purpose.
 - Write clear and descriptive commit messages.
 - Include tests for any new functionality.
-- Ensure your code follows the existing style and conventions of **Nexonix Linux**.
+- Ensure your code follows the existing style and conventions of **Nexonix Core**.
 
 ### 4. Code Review
 
 - Review open pull requests when possible.
-- Provide constructive feedback to help maintain the quality of **Nexonix Linux**.
+- Provide constructive feedback to help maintain the quality of **Nexonix Core**.
 - Be respectful and collaborative in discussions.
 
 ## Guidelines
@@ -40,6 +40,6 @@ There are several ways you can contribute to **Nexonix Linux**:
 
 ## Thank You!
 
-Your contributions make **Nexonix Linux** better for everyone.  
+Your contributions make **Nexonix Core** better for everyone.  
 Even small fixes, documentation updates, or suggestions are highly valued.  
-We look forward to your contributions and appreciate your help in making **Nexonix Linux** a stronger, more reliable project.
+We look forward to your contributions and appreciate your help in making **Nexonix Core** a stronger, more reliable project.

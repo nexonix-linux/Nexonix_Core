@@ -1,4 +1,4 @@
-# Pull Request for Nexonix Linux
+# Pull Request for Nexonix Core
 
 ## Description
 
